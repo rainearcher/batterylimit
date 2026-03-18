@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Battery Limit
+Comment=System tray app to control battery charge limit
+Exec=/usr/bin/python3 /opt/batterylimit/batterylimit.py
+Icon=battery
+Terminal=false
+Categories=Utility;System;
+X-GNOME-Autostart-enabled=true
+StartupNotify=false
